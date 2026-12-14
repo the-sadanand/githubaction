@@ -1,1 +1,10 @@
-
+name : Hello
+on : [push, workflow_dispatch]
+jobs:
+  greet: 
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Say hello
+        run : echo "Hello from Github Actions!"
+      - name: Show the date
+        run : date
